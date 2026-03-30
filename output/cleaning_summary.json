@@ -1,0 +1,28 @@
+{
+  "run_at": "2026-03-25T20:05:42.652258",
+  "duplicates_removed": 20,
+  "missing_before": {
+    "transaction_id": 0,
+    "date": 0,
+    "product": 0,
+    "category": 0,
+    "region": 46,
+    "sales_rep": 43,
+    "channel": 54,
+    "unit_price": 0,
+    "quantity": 0,
+    "discount_pct": 0,
+    "revenue": 0,
+    "cost": 0
+  },
+  "rows_dropped_missing": 0,
+  "outliers_removed": 351,
+  "rule_violations_removed": 0,
+  "final_rows": 1649,
+  "final_cols": 18,
+  "date_range": [
+    "2023-01-01",
+    "2024-12-31"
+  ],
+  "total_revenue": 2271994.26
+}

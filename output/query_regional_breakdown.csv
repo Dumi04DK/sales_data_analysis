@@ -1,0 +1,6 @@
+region,transactions,total_revenue,total_profit,avg_margin_pct,revenue_share_pct
+West,331,524939.97,186576.71,35.14,23.1
+Central,371,481171.66,169157.1,35.18,21.18
+East,336,457798.12,159447.96,34.62,20.15
+South,313,409164.43,143487.24,34.8,18.01
+North,298,398920.08,137050.02,34.5,17.56

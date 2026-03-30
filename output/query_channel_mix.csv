@@ -1,0 +1,5 @@
+channel,transactions,total_revenue,total_profit,avg_discount_pct,revenue_share_pct
+Direct Sales,473,658596.81,231687.47,6.87,28.99
+In-Store,402,540730.5,189076.94,7.49,23.8
+Online,404,538127.33,188241.45,6.87,23.69
+Partner,370,534539.62,186713.17,7.91,23.53
